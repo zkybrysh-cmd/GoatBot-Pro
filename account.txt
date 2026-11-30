@@ -98,6 +98,4 @@
         "creation": "2026-11-30T03:18:22.206Z",
         "lastAccessed": "2026-11-30T03:18:22.206Z"
     }
-]....
-
-Paste Your FB JSON COOKIES ✅
+]
